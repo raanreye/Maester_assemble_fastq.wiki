@@ -8,7 +8,9 @@
 ### Input:
 
   folder = Folder containing fastq files
+
   sample_name= The names of the files (Ex. file1.fastq.gz file2.fastq.gz), use 'all' if you want to run all the fastqs in your folder.
+
   cell_barcodes = File (.tsv or .txt) containing cell barcodes
 
 ### Output:
