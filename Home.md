@@ -21,12 +21,12 @@ Output:
 
 
 
-MORE DETAILS:
+# MORE DETAILS:
 
 The user can also change the following within the code if their sequences are different than the expected 10x or CURIO seq length.
 
 
-## Length for CURIO
+### Length for CURIO
   BB1    linker   BB2   UMI  polyA
 _______ ________ ______ ___ _______ final sequence
 
@@ -36,13 +36,16 @@ BB2_length = 6
 curio_umi_length = 9
 polyA = 10
 
-## Length for 10x genomics
+### Length for 10x genomics
    CB       UMI   
  _______ ________  final sequence
 
  CB_length = 16
   _10x_umi_length = 12
 
+
+### Load file in 1E7 read increments
+
 The script also separates the data into batches in order to handle larger fastq files.
-## Load file in 1E7 read increments
+
   batch_size = 1e7
